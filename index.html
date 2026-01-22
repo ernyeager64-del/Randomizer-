@@ -1,0 +1,45 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Who's the Spy?</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div class="card" id="setup">
+    <h1>Who's the Spy?</h1>
+    <p>Enter player names</p>
+    <input placeholder="Player 1">
+    <input placeholder="Player 2">
+    <input placeholder="Player 3">
+    <input placeholder="Player 4">
+    <input placeholder="Player 5">
+    <button onclick="startGame()">Start Game</button>
+  </div>
+
+  <div class="card hidden" id="pass">
+    <h2 id="counter"></h2>
+    <h1 id="currentPlayer"></h1>
+    <button onclick="showReveal()">Reveal Role</button>
+  </div>
+
+  <div class="card hidden" id="reveal">
+    <div class="flip-card" onclick="flipCard()">
+      <div class="flip-inner" id="flipInner">
+        <div class="flip-front">Tap to Reveal</div>
+        <div class="flip-back" id="roleText"></div>
+      </div>
+    </div>
+    <button class="bottom" onclick="nextPlayer()">Hide & Pass</button>
+  </div>
+
+  <div class="card hidden" id="end">
+    <h1>All Roles Assigned 🎉</h1>
+    <button onclick="location.reload()">Play Again</button>
+  </div>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
